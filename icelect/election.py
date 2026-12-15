@@ -84,7 +84,7 @@ class ElectionData:
             for row in csr:
                 assert len(row) == len(header)
                 ed.ballots.append(db.Ballot(
-                    electio_id=0,
+                    election_id=0,
                     receipt=row[0],
                     nonce=row[1],
                     ranks=[int(r) for r in row[2:]],
